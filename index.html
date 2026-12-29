@@ -8,10 +8,11 @@
   <link rel="canonical" href="https://phinamnguyen.github.io/">
   <link rel="alternate" hreflang="en" href="https://phinamnguyen.github.io/">
   <link rel="alternate" hreflang="vi" href="https://phinamnguyen.github.io/vi/">
-  <link rel="alternate" hreflang="zh" href="https://phinamnguyen888.github.io/zh/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://phinamnguyen.github.io/zh/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
   <meta property="og:title" content="Nguyen Phi Nam | Community Health, Interpreter &amp; Tour Guide in Nha Trang">
   <meta property="og:description" content="Connecting people with health services, places and languages in Nha Trang, Vietnam.">
   <meta property="og:url" content="https://phinamnguyen.github.io/">
@@ -154,6 +155,30 @@
     .nav-links a:hover {
       color: var(--red);
       text-decoration: none;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding-left: 0.75rem;
+      border-left: 1.5px solid var(--orange);
+      font-size: 0.88rem;
+    }
+
+    .lang-switch a {
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .lang-switch a[aria-current="page"] {
+      color: var(--red);
+      font-weight: 700;
+    }
+
+    .lang-sep {
+      color: var(--orange);
+      user-select: none;
     }
 
     @media (max-width: 560px) {
@@ -586,6 +611,13 @@
         <a href="#services">Services</a>
         <a href="#experience">Experience</a>
         <a href="#contact">Contact</a>
+        <span class="lang-switch" aria-label="Select language">
+          <a href="index.html" lang="en" aria-current="page">EN</a>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <a href="vi/index.html" lang="vi">VI</a>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <a href="zh/index.html" lang="zh-Hans">中文</a>
+        </span>
       </nav>
     </div>
   </header>
