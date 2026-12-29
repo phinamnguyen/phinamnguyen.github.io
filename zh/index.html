@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nguyễn Phi Nam | 芽庄社区健康专员、口译员与持证国际导游</title>
+  <meta name="description" content="Nguyễn Phi Nam —— 常驻越南芽庄的社区健康专员、持证国际导游、口译员、活动主持人及 Aptis 英语教师。">
+  <link rel="canonical" href="https://phinamnguyen.github.io/zh/">
+  <link rel="alternate" hreflang="en" href="https://phinamnguyen.github.io/">
+  <link rel="alternate" hreflang="vi" href="https://phinamnguyen.github.io/vi/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://phinamnguyen.github.io/zh/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="Nguyễn Phi Nam | 芽庄社区健康专员、口译员与持证国际导游">
+  <meta property="og:description" content="在越南芽庄，架起连接医疗健康服务、目的地与多元语言的桥梁。">
+  <meta property="og:url" content="https://phinamnguyen.github.io/zh/">
+  <meta property="og:image" content="https://phinamnguyen.github.io/portrait.jpg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- JSON-LD Person -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Nguyễn Phi Nam",
+    "url": "https://phinamnguyen.github.io/zh/",
+    "image": "https://phinamnguyen.github.io/portrait.jpg",
+    "email": "mailto:phinamnguyen888@gmail.com",
+    "jobTitle": ["社区健康专员", "持证国际导游", "口译员", "活动主持人（越语）", "Aptis 英语教师"],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "芽庄",
+      "addressRegion": "庆和省",
+      "addressCountry": "VN"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "芽庄大学 (Nha Trang University)"
+    },
+    "knowsLanguage": ["vi", "en", "zh"],
+    "sameAs": ["https://www.linkedin.com/in/phinamnguyen"]
+  }
+  </script>
+
+  <style>
+    :root {
+      --red: #B3261E;
+      --red-dark: #8F1D16;
+      --orange: #E8590C;
+      --bg: #FFF3EC;
+      --surface: #FFFFFF;
+      --text: #2B1210;
+      --muted: #61403C;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.65;
+      font-size: 16px;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Space Grotesk', "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.25;
+      margin: 0 0 0.75rem 0;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 1rem 0;
+    }
+
+    a {
+      color: var(--red);
+      text-decoration: none;
+    }
+
+    a:hover, a:focus-visible {
+      text-decoration: underline;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* Sticky Header & Scroll Offset */
+    section[id] {
+      scroll-margin-top: 7.5rem;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 243, 236, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 2px solid var(--orange);
+    }
+
+    .nav-wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0.85rem 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem 1.25rem;
+    }
+
+    .brand {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+      color: var(--red);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.9rem 1.5rem;
+    }
+
+    .nav-links a {
+      color: var(--text);
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--red);
+      text-decoration: none;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding-left: 0.75rem;
+      border-left: 1.5px solid var(--orange);
+      font-size: 0.88rem;
+    }
+
+    .lang-switch a {
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .lang-switch a[aria-current="page"] {
+      color: var(--red);
+      font-weight: 700;
+    }
+
+    .lang-sep {
+      color: var(--orange);
+      user-select: none;
+    }
+
+    @media (max-width: 560px) {
+      .brand {
+        width: 100%;
+      }
+      .nav-links {
+        width: 100%;
+        padding-top: 0.35rem;
+        border-top: 1px solid rgba(232, 89, 12, 0.3);
+      }
+    }
+
+    /* Layout Containers */
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    .section {
+      padding: 4.5rem 0;
+      border-top: 1px solid rgba(232, 89, 12, 0.28);
+    }
+
+    .section-label {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--red);
+      border-left: 3px solid var(--orange);
+      padding-left: 0.6rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-title {
+      font-size: clamp(1.75rem, 3.5vw, 2.35rem);
+      margin-bottom: 2rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 3.5rem 0 4rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .hero-name {
+      font-family: 'Space Grotesk', "PingFang SC", "Microsoft YaHei", sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 0.35rem;
+    }
+
+    .hero-roles {
+      display: inline-block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--red);
+      border-bottom: 2px solid var(--orange);
+      padding-bottom: 0.3rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4.4vw, 3.1rem);
+      margin-bottom: 1.35rem;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-about {
+      font-size: 1.06rem;
+      color: var(--muted);
+      margin-bottom: 1.75rem;
+      max-width: 58ch;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background-color: var(--red);
+      color: #FFFFFF;
+      font-weight: 600;
+      padding: 0.85rem 1.6rem;
+      border-radius: 8px;
+      border: 2px solid var(--red);
+      transition: background-color 0.15s ease;
+    }
+
+    .btn-primary:hover, .btn-primary:focus-visible {
+      background-color: var(--red-dark);
+      border-color: var(--red-dark);
+      text-decoration: none;
+    }
+
+    /* Photos & Labeled Fallback Placeholder */
+    .photo-box {
+      position: relative;
+      border-radius: 12px;
+      border: 2px solid var(--orange);
+      background-color: #FCE6D8;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+    }
+
+    .photo-box.portrait {
+      aspect-ratio: 4 / 5;
+      max-width: 390px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .photo-fallback {
+      display: none;
+      width: 100%;
+      height: 100%;
+      padding: 1.25rem;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: var(--text);
+      background: repeating-linear-gradient(
+        -45deg,
+        #FFF3EC,
+        #FFF3EC 12px,
+        #FCE6D8 12px,
+        #FCE6D8 24px
+      );
+    }
+
+    .photo-box.is-missing img {
+      display: none;
+    }
+
+    .photo-box.is-missing .photo-fallback {
+      display: flex;
+    }
+
+    .fallback-file {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--red);
+      background: var(--surface);
+      border: 1.5px solid var(--orange);
+      padding: 0.25rem 0.7rem;
+      border-radius: 6px;
+      margin-bottom: 0.45rem;
+      word-break: break-word;
+    }
+
+    .fallback-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    /* Stats Strip */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      margin-top: 3rem;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1.5px solid var(--orange);
+      border-radius: 10px;
+      padding: 1.25rem 1.1rem;
+    }
+
+    .stat-num {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.9rem;
+      font-weight: 700;
+      color: var(--red);
+      line-height: 1.1;
+      margin-bottom: 0.3rem;
+    }
+
+    .stat-desc {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1.5px solid var(--orange);
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+    }
+
+    .card.span-full {
+      grid-column: 1 / -1;
+    }
+
+    .card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--red);
+      border: 1.5px solid var(--orange);
+      background: var(--bg);
+      padding: 0.18rem 0.55rem;
+      border-radius: 5px;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Testimonial */
+    .quote-box {
+      margin-top: 2.25rem;
+      background: var(--surface);
+      border: 1.5px solid var(--orange);
+      border-left: 5px solid var(--orange);
+      border-radius: 10px;
+      padding: 1.5rem 1.75rem;
+    }
+
+    .quote-box blockquote {
+      margin: 0 0 0.6rem 0;
+      font-size: 1.08rem;
+      font-style: italic;
+      color: var(--text);
+    }
+
+    .quote-box figcaption {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--red);
+    }
+
+    /* Experience & Education */
+    .exp-columns {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .timeline {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+    }
+
+    .timeline li {
+      background: var(--surface);
+      border: 1.5px solid var(--orange);
+      border-radius: 10px;
+      padding: 1.25rem 1.35rem;
+    }
+
+    .role-meta {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--red);
+      margin-bottom: 0.2rem;
+    }
+
+    .role-title {
+      font-family: 'Space Grotesk', "PingFang SC", "Microsoft YaHei", sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+    }
+
+    .role-desc {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .sub-box {
+      background: var(--surface);
+      border: 1.5px solid var(--orange);
+      border-radius: 10px;
+      padding: 1.35rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .sub-box:last-child {
+      margin-bottom: 0;
+    }
+
+    .sub-box h3 {
+      font-size: 1.15rem;
+      padding-bottom: 0.5rem;
+      margin-bottom: 0.85rem;
+      border-bottom: 1.5px solid var(--orange);
+    }
+
+    .clean-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .clean-list li {
+      position: relative;
+      padding-left: 1.1rem;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    .clean-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.58em;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--red);
+    }
+
+    /* Contact & Footer */
+    .contact-card {
+      background: var(--surface);
+      border: 2px solid var(--orange);
+      border-radius: 12px;
+      padding: 2rem;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .contact-item-label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 0.3rem;
+    }
+
+    .contact-item-val {
+      font-family: 'Space Grotesk', "PingFang SC", "Microsoft YaHei", sans-serif;
+      font-size: 1.02rem;
+      font-weight: 600;
+      word-break: break-word;
+    }
+
+    .site-footer {
+      background-color: var(--text);
+      color: var(--bg);
+      border-top: 3px solid var(--orange);
+      padding: 2rem 0;
+      margin-top: 2rem;
+      font-size: 0.92rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem 1.5rem;
+    }
+
+    @media (max-width: 820px) {
+      .hero-grid,
+      .exp-columns,
+      .services-grid,
+      .contact-card {
+        grid-template-columns: 1fr;
+      }
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .hero {
+        padding-top: 2.25rem;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#">Nguyễn Phi Nam</a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#services">服务项目</a>
+        <a href="#experience">工作经历</a>
+        <a href="#contact">联系方式</a>
+        <span class="lang-switch" aria-label="选择语言">
+          <a href="../index.html" lang="en">EN</a>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <a href="../vi/index.html" lang="vi">VI</a>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <a href="index.html" lang="zh-Hans" aria-current="page">中文</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero & About -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <p class="hero-name">Nguyễn Phi Nam · 越南芽庄</p>
+            <div class="hero-roles">社区健康 · 口译员 · 国际导游 · 活动主持人 · 英语教师</div>
+            <h1>架起连接医疗健康服务、目的地与多元语言的桥梁。</h1>
+            <p class="hero-about">
+              我拥有超过 4 年的社区健康工作经验，长期与疾控中心（CDC）及各诊所协作开展项目。此外，我还提供口译服务、国际旅客导览及 Aptis 英语培训。我掌握英语、中文（HSK 5）和越南语。
+            </p>
+            <a class="btn-primary" href="#contact">与我合作</a>
+          </div>
+
+          <div class="photo-box portrait">
+            <img src="../portrait.jpg" alt="Nguyễn Phi Nam 在越南芽庄的个人照片" data-label="个人照片">
+            <div class="photo-fallback" aria-hidden="true">
+              <span class="fallback-file">../portrait.jpg</span>
+              <span class="fallback-note">个人照片（请将 portrait.jpg 放置于根目录）</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Key Numbers -->
+        <div class="stats-grid" aria-label="核心数据">
+          <div class="stat-card">
+            <div class="stat-num">500+</div>
+            <p class="stat-desc">每年触达服务对象</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">100+</div>
+            <p class="stat-desc">接受健康服务客户</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">100+</div>
+            <p class="stat-desc">带团导览次数</p>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">4+</div>
+            <p class="stat-desc">年社区健康工作经验</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+      <div class="container">
+        <span class="section-label">业务领域</span>
+        <h2 class="section-title">服务项目</h2>
+
+        <div class="services-grid">
+          <!-- 1 -->
+          <article class="card">
+            <div class="photo-box">
+              <img src="../community.jpg" alt="与诊所协作开展的社区健康外展服务现场" loading="lazy">
+              <div class="photo-fallback" aria-hidden="true">
+                <span class="fallback-file">../community.jpg</span>
+                <span class="fallback-note">社区健康外展服务（不显示受访者面部特征）</span>
+              </div>
+            </div>
+            <div>
+              <h3>社区健康外展与客户关怀</h3>
+              <p>与疾控中心（CDC）及当地诊所紧密配合，开展基层健康外展、客户支持与医疗服务转介对接。</p>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="card">
+            <div class="photo-box">
+              <img src="../tour.jpg" alt="Nguyễn Phi Nam 为国际游客提供导览服务" loading="lazy">
+              <div class="photo-fallback" aria-hidden="true">
+                <span class="fallback-file">../tour.jpg</span>
+                <span class="fallback-note">持证国际导游</span>
+              </div>
+            </div>
+            <div>
+              <h3>持证国际导游</h3>
+              <p>提供行程规划、后勤协调与细致周到的宾客服务。曾接待来自哥伦比亚、美国、加拿大、法国、英国、俄罗斯、马来西亚等国的游客并广受好评。</p>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="card">
+            <div class="photo-box">
+              <img src="../teaching.jpg" alt="在线 Aptis 英语辅导课程" loading="lazy">
+              <div class="photo-fallback" aria-hidden="true">
+                <span class="fallback-file">../teaching.jpg</span>
+                <span class="fallback-note">在线 Aptis 英语辅导</span>
+              </div>
+            </div>
+            <div>
+              <h3>在线 Aptis 英语辅导</h3>
+              <p>提供 1 对 1 至 1 对 4 的针对性在线小班教学，紧贴学员目标定制方案；曾辅导学员成功达到 C1 等级。</p>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="card">
+            <div class="photo-box">
+              <img src="../mc.jpg" alt="Nguyễn Phi Nam 在台上主持非政府组织公益活动" loading="lazy">
+              <div class="photo-fallback" aria-hidden="true">
+                <span class="fallback-file">../mc.jpg</span>
+                <span class="fallback-note">活动主持人（仅限越南语）</span>
+              </div>
+            </div>
+            <div>
+              <span class="badge">仅限越南语主持</span>
+              <h3>活动主持（MC）</h3>
+              <p>提供越南语会议与社区活动主持服务（仅限越南语），曾主持由联合国儿童基金会（UNICEF）、美国国际开发署（USAID）、全球基金（the Global Fund）及世界银行（the World Bank）资助的非政府组织项目活动。</p>
+            </div>
+          </article>
+
+          <!-- 5 (No photo) -->
+          <article class="card span-full">
+            <div>
+              <h3>英越口译与代表团联络</h3>
+              <p>为国际交流活动、环保公益项目及体育代表团提供准确流畅的英越交替传译及现场代表联络协调服务。</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Testimonial -->
+        <figure class="quote-box">
+          <blockquote>
+            &ldquo;老师分享的知识与指导不仅帮助我学好了英语，还让我对自己的职业发展有了更认真的思考。&rdquo;
+          </blockquote>
+          <figcaption>&mdash; Aptis 英语学员</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience" class="section">
+      <div class="container">
+        <span class="section-label">履历概览</span>
+        <h2 class="section-title">工作经历与资质证书</h2>
+
+        <div class="exp-columns">
+          <div>
+            <ul class="timeline">
+              <li>
+                <div class="role-meta">2022年至今 · 兼职</div>
+                <div class="role-title">值班主管 — 生活质量改善中心 (Center for Improving Quality of Life, LIFE)</div>
+                <p class="role-desc">负责督导约 20 人的团队开展艾滋病与性传播感染（HIV/STI）社区外展干预工作。</p>
+              </li>
+              <li>
+                <div class="role-meta">2023–2024年 · 兼职</div>
+                <div class="role-title">高级主管 — 社会发展研究院 (Institute for Social Development Studies, ISDS)</div>
+                <p class="role-desc">负责人员调配、社区外展、财务核算与宣传沟通；统筹组织了 20 余场 HIV 支持活动。</p>
+              </li>
+              <li>
+                <div class="role-meta">2025年4月 · 汉巴自然保护区 (Hòn Bà)</div>
+                <div class="role-title">口译员兼联络员 — 植树公益项目</div>
+                <p class="role-desc">为约 40 名亚太地区代表提供现场口译与随团联络协调服务。</p>
+              </li>
+              <li>
+                <div class="role-meta">芽庄</div>
+                <div class="role-title">随队联络官 — 芽庄国际沙滩排球锦标赛</div>
+                <p class="role-desc">担任马来西亚代表队的专职随队联络官。</p>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="sub-box">
+              <h3>代表性主持活动（MC）</h3>
+              <ul class="clean-list">
+                <li><strong>New PrEP 专题活动（2024年）</strong> — 担任 200 人规模活动的现场主持人（越南语）。</li>
+                <li><strong>社会发展研究院（ISDS）专题活动</strong> — 担任 100 人规模活动的现场主持人（越南语）。</li>
+              </ul>
+            </div>
+
+            <div class="sub-box">
+              <h3>教育背景与资格证书</h3>
+              <ul class="clean-list">
+                <li><strong>工商管理学士</strong>，芽庄大学（Nha Trang University）— 平均绩点 GPA 8.22/10（2020–2024年）</li>
+                <li><strong>Aptis 英语等级证书：</strong> C1</li>
+                <li><strong>汉语水平考试：</strong> HSK 5</li>
+                <li><strong>执业资格：</strong> 国际导游证</li>
+                <li><strong>获奖荣誉：</strong> 中文演讲比赛优秀奖（庆和省越中友好协会主办）</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <span class="section-label">保持联系</span>
+        <h2 class="section-title">联系方式</h2>
+
+        <div class="contact-card">
+          <div>
+            <div class="contact-item-label">电子邮箱</div>
+            <div class="contact-item-val">
+              <a href="mailto:phinamnguyen888@gmail.com">phinamnguyen888@gmail.com</a>
+            </div>
+          </div>
+          <div>
+            <div class="contact-item-label">领英 (LinkedIn)</div>
+            <div class="contact-item-val">
+              <a href="https://www.linkedin.com/in/phinamnguyen" target="_blank" rel="noopener noreferrer">linkedin.com/in/phinamnguyen</a>
+            </div>
+          </div>
+          <div>
+            <div class="contact-item-label">所在地</div>
+            <div class="contact-item-val">越南芽庄</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year">2026</span> Nguyễn Phi Nam</span>
+      <span>越南庆和省芽庄市</span>
+    </div>
+  </footer>
+
+  <script>
+    // Show labeled placeholder whenever a local photo is missing or fails to load
+    document.querySelectorAll('.photo-box img').forEach(function (img) {
+      function showFallback() {
+        img.parentElement.classList.add('is-missing');
+      }
+      img.addEventListener('error', showFallback);
+      if (img.complete && img.naturalWidth === 0) {
+        showFallback();
+      }
+    });
+
+    // Keep footer year current
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
